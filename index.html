@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Abdullah, a software engineering student at BCAS Campus."
+    />
+    <title>Abdullah | Software Developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <header>
+      <nav class="navbar">
+        <a href="#home" class="logo">Abdullah<span>.</span></a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="subtitle">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hi, I'm <span>Abdullah</span></h1>
+        <h2>Software Engineering Student</h2>
+
+        <p>
+          I like turning ideas into working websites and apps. Right now I'm
+          sharpening my skills in web development and looking for an internship
+          where I can build things that actually help people.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary-btn">See My Projects</a>
+          <a href="#contact" class="btn secondary-btn">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+      <div class="about-container">
+        <div class="about-image">
+          <img src="images/profile.jpg" alt="Photo of Abdullah" />
+        </div>
+
+        <div class="about-content">
+          <p class="section-subtitle">A BIT ABOUT ME</p>
+          <h2>About <span>Me</span></h2>
+
+          <p>
+            I'm studying for a BTEC HND in Software Engineering at BCAS Campus.
+            I got hooked on software through web development, and I've been
+            exploring everything around it ever since.
+          </p>
+
+          <p>
+            I learn best by building. Most of what I know comes from class
+            projects and my own experiments, and I'm always picking up something
+            new along the way.
+          </p>
+
+          <div class="about-details">
+            <div>
+              <strong>Studying</strong>
+              <span>BTEC HND in Software Engineering</span>
+            </div>
+            <div>
+              <strong>Where</strong>
+              <span>BCAS Campus</span>
+            </div>
+            <div>
+              <strong>Interested in</strong>
+              <span>Software Development</span>
+            </div>
+            <div>
+              <strong>Looking for</strong>
+              <span>An IT Internship</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills">
+      <div class="section-heading">
+        <p class="section-subtitle">WHAT I WORK WITH</p>
+        <h2>My <span>Skills</span></h2>
+        <p>
+          The tools and technologies I've used in my coursework and personal
+          projects.
+        </p>
+      </div>
+
+      <div class="skills-container">
+        <div class="skill-card">
+          <div class="skill-icon html-icon">H</div>
+          <h3>HTML</h3>
+          <p>Writing clean, semantic markup for web pages.</p>
+          <span class="skill-category">Frontend</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon css-icon">C</div>
+          <h3>CSS</h3>
+          <p>Designing layouts that look good on any screen size.</p>
+          <span class="skill-category">Frontend</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon js-icon">JS</div>
+          <h3>JavaScript</h3>
+          <p>Making pages interactive and responsive to users.</p>
+          <span class="skill-category">Programming</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon vue-icon">V</div>
+          <h3>Vue.js</h3>
+          <p>Building interactive interfaces out of reusable components.</p>
+          <span class="skill-category">Frontend Framework</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon php-icon">PHP</div>
+          <h3>PHP</h3>
+          <p>Handling the server-side logic behind web applications.</p>
+          <span class="skill-category">Backend</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon mysql-icon">DB</div>
+          <h3>MySQL</h3>
+          <p>Designing databases and writing SQL queries.</p>
+          <span class="skill-category">Databases</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon git-icon">G</div>
+          <h3>Git &amp; GitHub</h3>
+          <p>Tracking changes and keeping my projects organized.</p>
+          <span class="skill-category">Version Control</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects">
+      <div class="section-heading">
+        <p class="section-subtitle">THINGS I'VE BUILT</p>
+        <h2>Featured <span>Projects</span></h2>
+        <p>A couple of projects from my software engineering studies.</p>
+      </div>
+
+      <div class="projects-container">
+        <div class="project-card">
+          <div class="project-image">
+            <img
+              src="images/project-sampath.jpg"
+              alt="Screenshot of the Sampath Food City management system"
+            />
+          </div>
+
+          <div class="project-content">
+            <span class="project-type">Management System</span>
+            <h3>Sampath Food City</h3>
+            <p>
+              A management system for a grocery store. It keeps track of
+              customers, product categories, products and customer orders in one
+              place.
+            </p>
+
+            <div class="project-tech">
+              <span>PHP</span>
+              <span>MySQL</span>
+              <span>HTML</span>
+              <span>CSS</span>
+            </div>
+
+            <div class="project-links">
+              <!-- TODO: replace # with the real repository link -->
+              <a href="#" class="project-link">View on GitHub →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image">
+            <img
+              src="images/project-bakery.jpg"
+              alt="Screenshot of the Baker Best bakery website"
+            />
+          </div>
+
+          <div class="project-content">
+            <span class="project-type">Website</span>
+            <h3>Baker Best</h3>
+            <p>
+              A website for an artisan bakery, designed to show off its products
+              with a clean, easy-to-browse layout.
+            </p>
+
+            <div class="project-tech">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+
+            <div class="project-links">
+              <!-- TODO: replace # with the real repository link -->
+              <a href="#" class="project-link">View on GitHub →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="education">
+      <div class="section-heading">
+        <p class="section-subtitle">WHERE I'VE STUDIED</p>
+        <h2>My <span>Education</span></h2>
+        <p>The qualifications and courses I've completed so far.</p>
+      </div>
+
+      <div class="education-container">
+        <div class="education-card">
+          <span class="education-date">In progress</span>
+          <h3>BTEC HND in Software Engineering</h3>
+          <h4>BCAS Campus</h4>
+          <p>
+            Covering software engineering, programming, web development,
+            databases and computer systems.
+          </p>
+        </div>
+
+        <div class="education-card">
+          <span class="education-date">2022 – 2023</span>
+          <h3>Diploma in Information and Communication Technology</h3>
+          <h4>ICBT Campus</h4>
+          <p>Completed the Diploma in ICT.</p>
+        </div>
+
+        <div class="education-card">
+          <span class="education-date">2024 – 2025</span>
+          <h3>AAT – Levels 1 to 3</h3>
+          <p>Passed the AAT examinations from Level 1 through Level 3.</p>
+        </div>
+
+        <div class="education-card">
+          <span class="education-date">2024</span>
+          <h3>G.C.E. Advanced Level</h3>
+          <p>Sat the G.C.E. Advanced Level examination.</p>
+        </div>
+
+        <div class="education-card">
+          <span class="education-date">2022</span>
+          <h3>CEFR A2 Key English Preparation</h3>
+          <p>Finished the CEFR A2 Key English preparation course.</p>
+        </div>
+
+        <div class="education-card">
+          <span class="education-date">2021</span>
+          <h3>G.C.E. Ordinary Level</h3>
+          <p>Sat the G.C.E. Ordinary Level examination.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="experience">
+      <div class="section-heading">
+        <p class="section-subtitle">WORK HISTORY</p>
+        <h2>Work <span>Experience</span></h2>
+        <p>
+          My time in the travel industry taught me how to work with people and
+          stay organized under pressure.
+        </p>
+      </div>
+
+      <div class="experience-container">
+        <div class="experience-card">
+          <span class="experience-date">March 2025 – May 2026</span>
+          <h3>Ticketing Executive</h3>
+          <h4>Air Rates Travels &amp; Tours</h4>
+
+          <ul>
+            <li>Answered customer questions and helped with travel plans.</li>
+            <li>Handled flight reservations and bookings.</li>
+            <li>Kept customer records and travel documents in order.</li>
+            <li>Worked daily with computerized booking systems.</li>
+            <li>Coordinated travel requirements and special requests.</li>
+          </ul>
+        </div>
+
+        <div class="experience-card">
+          <span class="experience-date">June 2026 – October 2026</span>
+          <h3>Travel Executive</h3>
+          <h4>Travel360</h4>
+
+          <ul>
+            <li>Helped plan trips and put together itineraries.</li>
+            <li>Responded to customer questions and requests.</li>
+            <li>Arranged hotels and transportation.</li>
+            <li>Kept customer records and travel documents up to date.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+      <div class="section-heading">
+        <p class="section-subtitle">GET IN TOUCH</p>
+        <h2>Contact <span>Me</span></h2>
+        <p>
+          Got an internship opportunity, a question, or just want to say hi? I'd
+          love to hear from you.
+        </p>
+      </div>
+
+      <div class="contact-container">
+        <div class="contact-info">
+          <h3>Let's Connect</h3>
+
+          <p>
+            I'm always happy to chat with people in the IT industry and learn
+            about new opportunities. Reach out through any of these.
+          </p>
+
+          <div class="contact-item">
+            <div class="contact-icon">@</div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:abdullahrilwan26@gmail.com">
+                abdullahrilwan26@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">GH</div>
+            <div>
+              <h4>GitHub</h4>
+              <a
+                href="https://github.com/abdullahrilwan26-alt"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                See my code on GitHub
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">in</div>
+            <div>
+              <h4>LinkedIn</h4>
+              <a
+                href="https://www.linkedin.com/in/abdullah-rilwan-275046280/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Connect on LinkedIn
+              </a>
+            </div>
+          </div>
+
+          <a href="documents/cv.pdf" class="btn primary-btn cv-button" download>
+            Download My CV ↓
+          </a>
+        </div>
+
+        <div class="contact-form">
+          <h3>Send Me a Message</h3>
+
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="Your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input
+                type="email"
+                id="email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input
+                type="text"
+                id="subject"
+                placeholder="What's this about?"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                rows="5"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn primary-btn">
+              Send Message →
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <a href="#home" class="logo">Abdullah<span>.</span></a>
+      <p>© 2026 Abdullah. All rights reserved.</p>
+      <a href="#home" class="back-to-top">Back to top ↑</a>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
